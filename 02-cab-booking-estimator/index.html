@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cab Booking Estimator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Cab Fare Estimator</h2>
+    <input id="km" type="number" placeholder="Distance (km)" />
+    <select id="cabType">
+      <option value="12">Mini (₹12/km)</option>
+      <option value="16">Sedan (₹16/km)</option>
+      <option value="22">SUV (₹22/km)</option>
+    </select>
+    <button onclick="bookCab()">Estimate & Book</button>
+    <p id="fare"></p>
+    <ul id="history"></ul>
+  </div>
+  <script src="CabBooking.js"></script>
+</body>
+</html>

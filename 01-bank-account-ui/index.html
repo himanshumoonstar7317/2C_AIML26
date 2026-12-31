@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bank Account UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Bank Account</h2>
+    <p>Balance: ₹<span id="balance">0</span></p>
+    <input id="amount" type="number" placeholder="Enter amount" />
+    <div class="row">
+      <button onclick="deposit()">Deposit</button>
+      <button onclick="withdraw()">Withdraw</button>
+    </div>
+    <p id="msg"></p>
+  </div>
+  <script src="BankAccount.js"></script>
+</body>
+</html>
